@@ -1,5 +1,5 @@
 
-The most important concepts of the Optimal Framework are the broker, plugins and schemas.
+The most important concepts of the Optimal Framework are the broker, schemas, nodes and plugins.
 
 ## Broker
 In the conceptual middle of the system is the broker. 
