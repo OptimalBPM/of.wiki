@@ -14,6 +14,14 @@ It is not only used to validate and define the data in the MongoDB database back
 
 All data in OF are required to have a valid schema reference that it adheres to, and are dictionaries that is turned back and forth into JSON when transmitted.
 
+## Nodes
+
+A common problem for systems are persistent and generalize storage of settings and entities. As a system evolves, they tend to end up everywhere in the backend. The node tree is an approach to solve that.
+
+Each node in the tree has a schemaRef, which could be seen as the node type.
+All nodes must adhere to the [node](https://github.com/OptimalBPM/of/blob/master/schemas/node.json) schema, which includes information on allowed child nodes, permissions and so forth.
+
+All manipulation of nodes are done using the node [REST API](https://github.com/OptimalBPM/of/blob/master/broker/cherrypy_api/node.py).
 
 ## Plugins
 All functionality is added via plugins. 
