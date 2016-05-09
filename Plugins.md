@@ -24,7 +24,7 @@ Example of how hooks are called:
 
 And this would be an example of how a typical hooks.ts would perhaps look:
 
-```
+```js
 
 import {ProcessController} from "process/controllers/process"
 import {VerticalDraggableMenuController} from "process/controllers/verticalDraggableMenuController"
