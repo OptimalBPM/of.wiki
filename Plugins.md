@@ -22,7 +22,7 @@ Example of how hooks are called:
 
 `plugins.callHook("init",app, $routeProvider)`
 
-And this would be an example of how a typical hooks.ts would perhaps look:
+And this would be an example of how a typical hooks.ts implementation would perhaps look:
 
 ```js
 
