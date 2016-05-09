@@ -1,9 +1,53 @@
 
+
+
 ## Hooks
 
 An important feature of the Optimal Framework plugin framework is its hook system.
 The hook system is present on both the backend and the client.
 
 Hooks are basically centrally organised callbacks, that are called if they are defined.
-For example, if an admin UI plugin wants to add menu items, it implements a function called initMenu in its hooks.ts.
+For example, if an admin UI plugin wants to add menu items, it implements a function called initMenu in its hooks.ts. If a backend plugin do, it implements it in its hooks.py.
 
+### Admin UI 
+_(Note: This section describes functionality under development)_
+
+In the admin UI callbacks are implemented in the `plugins` service.
+It has a callHook()-function:
+`plugins.callHook(hookName, param1, param2...)`
+
+If that function is called, the plugins class loops all registered plugins that has an "init"-function defined in their hooks.ts (and isn't marked "failed" because of some earlier error).
+
+Example of how hooks are called: 
+
+`plugins.callHook("init",app, $routeProvider)`
+
+And this would be an example of how a typical hooks.ts would perhaps look:
+
+```
+
+import {ProcessController} from "process/controllers/process"
+import {VerticalDraggableMenuController} from "process/controllers/verticalDraggableMenuController"
+import {process} from "process/directives/process"
+import {control} from "process/directives/control"
+import {verticalDraggableMenu} from "process/directives/verticalDraggableMenu"
+export function init(app, $routeProvider){
+    // Register controllers
+    app.controller("ProcessController", ["$scope","$http","$q","$timeout", ProcessController]);
+    app.controller("ControlController", ["$scope","$http","$cookies","$interval", ControlController]);
+    app.controller("VerticalDraggableMenuController", ["$scope","$timeout", VerticalDraggableMenuController]);
+    // Register directives
+    app.directive("process", process);
+    app.directive("control", control);
+    app.directive("verticalDraggableMenu", verticalDraggableMenu);
+	// Register routes
+    $routeProvider.when("/process", {"templateUrl": "process/views/process.html"})
+        .when("/control", {"templateUrl": "process/views/control.html"})
+​
+​
+};
+​
+export function initMenus(menus){
+    menus.append({"caption": "control", "path";"/admin/control"})
+}
+```
