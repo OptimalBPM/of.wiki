@@ -1,7 +1,7 @@
 
 ## Hooks
 
-A feature of the Optimal Framework is its hook system.
+An important feature of the Optimal Framework plugin framework is its hook system.
 The hook system is present on both the backend and the client.
 
 Hooks are basically centrally organised callbacks, that are called if they are defined.
