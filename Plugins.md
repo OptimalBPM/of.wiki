@@ -1,7 +1,7 @@
 
 
 
-## Hooks
+# Hooks
 
 An important feature of the Optimal Framework plugin framework is its hook system.
 The hook system is present on both the backend and the client.
@@ -9,7 +9,7 @@ The hook system is present on both the backend and the client.
 Hooks are basically centrally organised callbacks, that are called if they are defined.
 For example, if an admin UI plugin wants to add menu items, it implements a function called initMenu in its hooks.ts. If a backend plugin do, it implements it in its hooks.py.
 
-### Admin UI 
+## Admin UI 
 _(Note: This section describes functionality under development)_
 
 In the admin UI callbacks are implemented in the `plugins` service.
@@ -18,7 +18,9 @@ It has a callHook()-function:
 
 If that function is called, the plugins class loops all registered plugins that has an "init"-function defined in their hooks.ts (and isn't marked "failed" because of some earlier error).
 
-Example of how hooks are called: 
+### Example
+
+ of how hooks are called: 
 
 `plugins.callHook("init",app, $routeProvider)`
 
@@ -47,6 +49,35 @@ export function init(app, $routeProvider){
 ​
 };
 ​
+```
+
+### Available hooks
+
+####init(app, $routeProvider)
+Init is called when the admin ui application is initialised.
+
+
+```js
+
+import {SomeController} from "myplugin/controllers/someController"
+import {some} from "myplugin/directives/some"
+export function init(app, $routeProvider){
+    // Register controllers
+    app.controller("SomeController", ["$scope","$http","$q","$timeout", SomeController]);
+    // Register directives
+    app.directive("some", some);
+    // Register routes (chained)
+    $routeProvider.when("/some", {"templateUrl": "some/views/some.html"})
+        .when("/someOther", {"templateUrl": "process/views/someOther.html"})
+​
+};
+​
+```
+
+####initMenus(menus)**
+InitMenu is called when the admin ui menu is initialised. menus is an array of dicts with subitems and so on.
+
+```ts
 export function initMenus(menus){
     menus.append({"caption": "control", "path";"/admin/control"})
 }
