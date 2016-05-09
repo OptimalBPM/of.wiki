@@ -1,5 +1,11 @@
 
+# Central management
 
+OF manages its plugins centrally, in basically the same way on the frontend as the client.
+
+The plugins-class implementations are, responsible for handling all aspects of the plugins, like loading, initialisation and control.
+
+It is also meant to enable system to fail more gracefully. If, for example, a plugin raises unexpected errors it, and its dependent plugins, will not be loaded further, enabling the core system to start anyway and provide information and ways to solve most problems.
 
 # Hooks
 
