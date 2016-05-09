@@ -87,3 +87,10 @@ export function initMenus(menus){
     menus.append({"caption": "control", "path";"/admin/control"})
 }
 ```
+
+## Backend
+
+In the backend callbacks are implemented in the `plugins` class.
+It has a callHook()-function:
+`plugins.call_hook(self, _hook_name, **kwargs)`
+
