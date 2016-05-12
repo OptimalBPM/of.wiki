@@ -45,5 +45,5 @@ Writes an [event](https://github.com/OptimalBPM/of/blob/master/schemas/event.jso
 Returns a structure with the environment of the broker(will move to the admin plugin)
 
 #Node
-The node has an interface to the node tree of OF.
+The node has an interface to the node tree of the Optimal Framework. The Node tree holds all settings and entities of the Optimal Framework.
 https://github.com/OptimalBPM/of/blob/master/broker/cherrypy_api/node.py
