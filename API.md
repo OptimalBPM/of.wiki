@@ -1,4 +1,5 @@
 The Base API of Optimal Framework contains of authentication, plugin management and access to the node tree.
+It receives and returns json data.
 
 # Broker
 The broker is the main server side script of OF. It presents the following API for peers that wish to connect to it.
@@ -43,8 +44,6 @@ Writes an [event](https://github.com/OptimalBPM/of/blob/master/schemas/event.jso
 ##get_broker_environment
 Returns a structure with the environment of the broker(will move to the admin plugin)
 
-
-
-https://github.com/OptimalBPM/of/blob/master/broker/cherrypy_api/broker.py
-
+#Node
+The node has an interface to the node tree of OF.
 https://github.com/OptimalBPM/of/blob/master/broker/cherrypy_api/node.py
