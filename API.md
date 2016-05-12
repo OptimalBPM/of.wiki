@@ -5,6 +5,7 @@ It receives and returns json data.
 The broker is the main server side script of OF. It presents the following API for peers that wish to connect to it.
 ##register
 **All other functions except status needs a set session id**
+
 To register as a peer, or basically log in, this function is called. 
 It takes a JSON structure that adheres to the [register schema](https://github.com/OptimalBPM/of/blob/master/schemas/register.json).
 
