@@ -1,6 +1,8 @@
 The Base API of Optimal Framework contains of authentication, plugin management and access to the node tree.
 It receives and returns json data.
 
+_Note: It is likely that you also use the admin-ui plugin, its API is defined [here](https://github.com/OptimalBPM/of-admin/wiki/API)_
+
 # Broker
 The broker is the main server side script of OF. It presents the following API for peers that wish to connect to it.
 ##register
@@ -40,10 +42,9 @@ Takes no parameters, returns the text "up".
 
 ##write_to_log
 
-Writes an [event](https://github.com/OptimalBPM/of/blob/master/schemas/event.json) to the log.
+Writes an supplied [event](https://github.com/OptimalBPM/of/blob/master/schemas/event.json) to the log.
 
-##get_broker_environment
-Returns a structure with the environment of the broker(will move to the admin plugin)
+
 
 #Node
 The node has an interface to the node tree of the Optimal Framework. The Node tree holds all settings and entities of the Optimal Framework.
