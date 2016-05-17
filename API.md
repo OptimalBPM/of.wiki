@@ -47,15 +47,18 @@ Writes an supplied [event](https://github.com/OptimalBPM/of/blob/master/schemas/
 
 
 #Node
-The node has an interface to the node tree of the Optimal Framework. The Node tree holds all settings and entities of the Optimal Framework.
+This is the interface to the node tree of the Optimal Framework. The node tree holds all settings and entities of the Optimal Framework.
 https://github.com/OptimalBPM/of/blob/master/broker/cherrypy_api/node.py
 
 ## save
-Takes a [node](https://github.com/OptimalBPM/of/blob/master/schemas/node.json)-compatible descendant and stores it into the database. If _id is not set, it will create a new one and return that _id. If set, it will overwrite an existing node.
+Takes a [node](https://github.com/OptimalBPM/of/blob/master/schemas/node.json)-compatible descendant and stores it into the database. If _id is not set, it will create a new one(MongoDB objectId) and return that _id. If set, it will overwrite an existing node and return that _id.
 
-find
+If the user does not have the "admin_everything"-right or belong to any groups that that have write permission on a specific object, an error is raised.
 
-lookup
+##find
+Takes an [OF-condition](https://github.com/OptimalBPM/of/blob/master/schemas/conditions.json)(basically a MongoDB filter) and queries the node collection for that value. Will only search in the "node" collection and return matching nodes that the groups the user belongs to have read permission for. 
+
+
 
 
 remove
