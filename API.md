@@ -6,7 +6,7 @@ _Note: It is likely that you also use the admin-ui plugin, its API is defined [h
 # Broker
 The broker is the main server side script of OF. It presents the following API for peers that wish to connect to it.
 ##register
-**All other functions except status needs a set session id**
+**All other functions except status needs a set session_id cookie (is set here)**
 
 To register as a peer, or basically log in, this function is called. 
 It takes a JSON structure that adheres to the [register schema](https://github.com/OptimalBPM/of/blob/master/schemas/register.json).
@@ -49,3 +49,21 @@ Writes an supplied [event](https://github.com/OptimalBPM/of/blob/master/schemas/
 #Node
 The node has an interface to the node tree of the Optimal Framework. The Node tree holds all settings and entities of the Optimal Framework.
 https://github.com/OptimalBPM/of/blob/master/broker/cherrypy_api/node.py
+
+## save
+Takes a [node](https://github.com/OptimalBPM/of/blob/master/schemas/node.json)-compatible descendant and stores it into the database. If _id is not set, it will create a new one and return that _id. If set, it will overwrite an existing node.
+
+find
+
+lookup
+
+
+remove
+
+load_node
+
+load_children
+
+history
+
+get_schemas
