@@ -60,13 +60,21 @@ Takes an [OF-condition](https://github.com/OptimalBPM/of/blob/master/schemas/con
 
 
 
+##lookup
+Like find, but returns a list of value-name objects for use in drop downs.
 
-remove
+##remove
+Removes the node with the specified id, given appropriate permissions apply.
 
-load_node
+##load_node
+Returns the node with the specified id, given appropriate permissions apply.
 
-load_children
+##load_children
+Returns the node with the specified id, given appropriate permissions apply.
 
-history
 
-get_schemas
+##history
+Returns the history of the node with the specified id, given appropriate permissions apply.
+
+##get_schemas
+Returns a list of all defined schemas of the Optimal Framework and loaded plugins.
