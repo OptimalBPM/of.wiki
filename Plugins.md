@@ -38,7 +38,7 @@ plugins.call_hook("my_hook_name", "Text1", "Text2")
 
 ..will cause:
 ```python
-my_hook_name(firstpart, lastpart):
+def my_hook_name(firstpart, lastpart):
    print("My hook wrote " + firstpart + " and " + lastpart + "!")
 ```
 
