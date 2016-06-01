@@ -39,4 +39,4 @@ def init_web(_broker_scope):
 ##Defining hooks
 
 Actually, you do not have to define hooks in the backend, you just call them and the plugin management handles if it is implemented anywhere. 
-**This is a distinct difference from for example the admin UI plugin _frontend_, where the plugins are defined in the definitions. This because the introspection features are a bit more difficult to handle there, and because it is typescript.**
+_This is a distinct difference from for example the admin UI plugin frontend, where the plugins are defined in the definitions. This because the introspection features are a bit more difficult to handle there, and because it is typescript._
