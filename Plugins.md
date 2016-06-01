@@ -15,5 +15,5 @@ Hooks are basically centrally organised callbacks, that are called if they are d
 It has a callHook()-function:
 `plugins.call_hook(self, _hook_name, **kwargs)`
 
-The only thing the plugin has to do, is to implements the function it in its hooks.py.
+The only thing the plugin has to do, is to implements the function it in its hooks.py. Or whatever it chooses to call the hook file, that is defined in the [hooks_module](https://github.com/OptimalBPM/of-admin/blob/master/definitions.json#L7)-setting.
 
