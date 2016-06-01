@@ -36,13 +36,13 @@ So this call:
 plugins.call_hook("my_hook_name", "Text1", "Text2")
 ```
 
-..will cause, if defined in the hooks file:
+..will, if defined in the hooks file, cause this function:
 ```python
 def my_hook_name(firstpart, lastpart):
    print("My hook wrote " + firstpart + " and " + lastpart + "!")
 ```
 
-..to be called, causing the following output:
+..to be called, producing the following output:
 ```
 My hook wrote Text1 and Text2!
 ```
