@@ -40,3 +40,26 @@ def init_web(_broker_scope):
 
 Actually, you do not have to define hooks in the backend, you just call them and the plugin management handles if it is implemented anywhere. 
 _This is a distinct difference from for example the admin UI plugin frontend, where the plugins are defined in the definitions. This because the introspection features are a bit more difficult to handle there, and because it is typescript._
+
+This means that calling a hook is just:
+```python
+plugins.call_hook("my_hook_name", argument1, .. , argumentN)
+```
+
+And if any plugin has implemented a function called "my_hook_name" in its hooks-file, that function will be called.
+
+So this call:
+```python
+plugins.call_hook("my_hook_name", "Text1", "Text2")
+```
+
+..will cause:
+```python
+my_hook_name(firstpart, lastpart):
+   print("My hook wrote " + firstpart + " and " + lastpart + "!")
+```
+
+..to be called, causing the following output:
+```
+My hook wrote Text1 and Text2!
+```
