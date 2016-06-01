@@ -47,7 +47,7 @@ def my_hook_name(firstpart, lastpart):
 My hook wrote Text1 and Text2!
 ```
 
-Here is an example of how such a hook may look, this actually also calls its own hooks:
+Here is an example of how an actual hook may look, this is the hook that adds the administrative backend to the broker, and it actually also calls its own hooks, hooks implemented by plugins that want to add to the OF backend after the OF admin plugin has been initiated:
 ```python
 from .lib.admin import CherryPyAdmin
 
