@@ -36,7 +36,7 @@ So this call:
 plugins.call_hook("my_hook_name", "Text1", "Text2")
 ```
 
-..will cause:
+..will cause, if defined in the hooks file:
 ```python
 def my_hook_name(firstpart, lastpart):
    print("My hook wrote " + firstpart + " and " + lastpart + "!")
