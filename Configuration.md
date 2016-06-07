@@ -52,14 +52,23 @@ The database section hold settings that pertains to the database backend, server
 
 ### Event categories
 
-`notification` = 0  # A notification
+`notification`: A notification
 
 ### Error categories
-`internal` = An internal error, likely a bug in the system
-`invalid` = A validation error, some information failed to validate, invalid reference
-`communication` = A communications error
-`service` = A service level error, such as a failure to start or configuration errors
-`resource` =  A resource error indicating a lack of memory, space or time/cpu or other resource
-`right` = A security related error, insufficient permissions or rights
-`permission` = A security related error, insufficient permissions or rights
-`uncategorized` = Uncategorized error
+`internal`: An internal error, likely a bug in the system  
+`invalid`: A validation error, some information failed to validate, invalid reference  
+`communication`: A communications error  
+`service`: A service level error, such as a failure to start or configuration errors  
+`resource`: A resource error indicating a lack of memory, space or time/cpu or other resource  
+`right`: A security related error, insufficient rights  
+`permission`: A security related error, insufficient permissions 
+`uncategorized` = Uncategorized error  
+### Node change categories
+`add` Something was added
+`remove` Something was removed
+`change` Something was changed
+
+### Attack categories
+`probe` The system considers itself being probed
+`dos` The system considers itself being under a denial-of-service attack
+`breakin` The system consider sitself being broken in to
