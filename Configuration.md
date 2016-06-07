@@ -30,8 +30,10 @@ Because the most basic use case is:
 * the plugin folder is a folder called "plugins" in the application home folder, which in turn is at "~/optimalframework".
 
 # Sections
+
 ## broker/address
 The peer address, or peer name of the broker, an example would be "broker01", as above.
+
 ## broker/pluginFolder
 A path to the folder of the plugins, if not `~/optimalframework/plugins`
 
