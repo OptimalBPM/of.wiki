@@ -25,7 +25,7 @@ This is how the default file looks.
 ```
 
 Actually, the broker could have defaults for all these settings, except for the peer address.
-Because the basic use case is that OF:
-* just runs against a local MongoDB instance 
-* and that the plugin folder is a folder called "plugins" in the application home folder, which in turn is at "~/optimalframework".
+Because the most basic use case is:
+* that OF just runs against a local MongoDB instance without any authentication
+* the plugin folder is a folder called "plugins" in the application home folder, which in turn is at "~/optimalframework".
 
