@@ -36,3 +36,13 @@ The peer address, or peer name of the broker, an example would be "broker01", as
 
 ## database
 The database section hold settings that pertains to the database backend, server name, and credentials.
+
+## logging
+The logging section sets the logging levels.
+### severityLevel
+Events with a lower severity than this setting, will not be reported.
+
+### databaseLevel
+Events with a lower severity than this setting, will not be reported to the database.
+The reason for this setting is that sometimes one just want to debug on the client while not filling the database event log with debugging information.
+
