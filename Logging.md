@@ -28,12 +28,12 @@ However, the severity of an event isn't enough information. So OF also divides e
 `permission`: A security related error, insufficient permissions  
 `uncategorized` Uncategorized error  
 
-### Node change categories
+#### Node change categories
 `add` Something was added  
 `remove` Something was removed  
 `change` Something was changed  
 
-### Attack categories
+#### Attack categories
 `probe` The system considers itself being probed  
 `dos` The system considers itself being under a denial-of-service attack  
 `breakin` The system considers itself being broken in to  
