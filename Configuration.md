@@ -42,13 +42,13 @@ The database section hold settings that pertains to the database backend, server
 
 
 ### Severity levels
-`debug` = Debugging message 
-`info` = Informational message 
-`warning` = A warning 
-`alert` = Action must be taken immediately 
-`user` = A user error or error that can be corrected by the user 
-`error` = A problem but doesn't stop execution 
-`fatal` = A problem that causes something to stop functioning 
+`debug` = Debugging message  
+`info` = Informational message  
+`warning` = A warning  
+`alert` = Action must be taken immediately  
+`user` = A user error or error that can be corrected by the user  
+`error` = A problem but doesn't stop execution  
+`fatal` = A problem that causes something to stop functioning  
 
 ### Event categories
 
