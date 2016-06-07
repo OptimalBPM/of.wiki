@@ -29,3 +29,10 @@ Because the most basic use case is:
 * that OF just runs against a local MongoDB instance without any authentication
 * the plugin folder is a folder called "plugins" in the application home folder, which in turn is at "~/optimalframework".
 
+# Sections
+## address
+The peer address, or peer name of the broker, an example would be "broker01", as above.
+
+
+## database
+The database section hold settings that pertains to the database backend.
