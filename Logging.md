@@ -5,6 +5,7 @@ Logging is an important part of the Optimal framework, these are
 
 ### Severity levels
 To be able to respond intelligently to events in the system, and also to be able to filter data for the users, OF uses severity levels:
+
 `debug` Debugging message  
 `info` Informational message  
 `warning` A warning  
