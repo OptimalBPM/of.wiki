@@ -23,7 +23,7 @@ Logging is an important part of the Optimal framework, these are
 `service`: A service level error, such as a failure to start or configuration errors  
 `resource`: A resource error indicating a lack of memory, space or time/cpu or other resource  
 `right`: A security related error, insufficient rights  
-`permission`: A security related error, insufficient permissions 
+`permission`: A security related error, insufficient permissions  
 `uncategorized` Uncategorized error  
 
 ### Node change categories
