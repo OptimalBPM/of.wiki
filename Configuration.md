@@ -71,4 +71,4 @@ The database section hold settings that pertains to the database backend, server
 ### Attack categories
 `probe` The system considers itself being probed  
 `dos` The system considers itself being under a denial-of-service attack  
-`breakin` The system consider sitself being broken in to  
+`breakin` The system considers itself being broken in to  
