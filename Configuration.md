@@ -46,3 +46,5 @@ Events with a lower severity than this setting, will not be reported.
 Events with a lower severity than this setting, will not be reported to the database.
 The reason for this setting is that sometimes one just want to debug on the client while not filling the database event log with debugging information.
 
+## Extending
+Plugins of OF may well want to extend this and use their own settings, for this the "init_broker_scope"-hook is provided. See the [Optimal BPM plug-in for an example](https://github.com/OptimalBPM/optimalbpm/blob/master/hooks_broker.py#L10).
