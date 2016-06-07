@@ -16,7 +16,7 @@ To be able to respond intelligently to events in the system, and also to be able
 ### Event categories
 However, the severity of an event isn't enough information. So OF also divides events into categories:
 
-`notification`: A notification   
+`notification`: A notification, can be any information, like "the system has started"
 
 #### Error categories
 `internal`: An internal error, likely a bug in the system  
