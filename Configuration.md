@@ -30,12 +30,16 @@ Because the most basic use case is:
 * the plugin folder is a folder called "plugins" in the application home folder, which in turn is at "~/optimalframework".
 
 # Sections
-## address
+## broker/address
 The peer address, or peer name of the broker, an example would be "broker01", as above.
+## broker/pluginFolder
+A path to the folder of the plugins, if not `~/optimalframework/plugins`
 
-
-## database
+## broker/database
 The database section hold settings that pertains to the database backend, server name, and credentials.
+
+### broker/database/databaseName
+The name of the MongoDB backend database
 
 ## logging
 The logging section sets the logging levels.
