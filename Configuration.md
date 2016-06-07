@@ -41,12 +41,12 @@ The database section hold settings that pertains to the database backend, server
 ### broker/database/databaseName
 The name of the MongoDB backend database
 
-## logging
+## broker/logging
 The logging section sets the logging levels.
-### severityLevel
+### broker/logging/severityLevel
 Events with a lower severity than this setting, will not be reported.
 
-### databaseLevel
+### broker/logging/databaseLevel
 Events with a lower severity than this setting, will not be reported to the database.
 The reason for this setting is that sometimes one just want to debug on the client while not filling the database event log with debugging information.
 
