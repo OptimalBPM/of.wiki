@@ -1,0 +1,24 @@
+The configuration of the broker is almost completely done in the database, as with all Optimal Framework peers it stores its configuration in its node.
+
+However, there are some settings that affect the startup of the system, and are therefore in a config file.
+This is how the default file looks. There are some things that the broker needs to know:
+* It peer address; This is to separate it from other peers and get the database stored settings.
+* Information on the MongoDB backend; In the "database" section, the name of the database, credentials and so forth are stored.
+* Logging; What should be logged (default is "information") and to where. If, for example, the broker won't start, one may want to enable the debug-level. This setting *could* be stored in the database, but if the broker doesn't start properly, there might not be a connection to the database, so that setting might be both unavailable and perhaps impractical to set without a UI. However, it might be so that the file setting, if set takes precendence.
+
+```js
+{
+  "broker": {
+    "address": "broker01",
+    "pluginFolder": "~/develop/of/config/plugins",
+    "database": {
+      "databaseName": "test_of"
+    },
+    "logging": {
+      "severityLevel": "debug",
+      "databaseLevel": "information"
+    }
+  }
+}
+```
+
