@@ -35,4 +35,31 @@ The peer address, or peer name of the broker, an example would be "broker01", as
 
 
 ## database
-The database section hold settings that pertains to the database backend.
+The database section hold settings that pertains to the database backend, server name, and credentials.
+
+## logging:
+
+
+
+### Severity levels
+`debug` = Debugging message
+`info` = Informational message
+`warning` = A warning
+`alert` = Action must be taken immediately
+`user` = A user error or error that can be corrected by the user
+`error` = A problem but doesn't stop execution
+`fatal` = A problem that causes something to stop functioning
+
+### Event categories
+
+`notification` = 0  # A notification
+
+### Error categories
+`internal` = An internal error, likely a bug in the system
+`invalid` = A validation error, some information failed to validate, invalid reference
+`communication` = A communications error
+`service` = A service level error, such as a failure to start or configuration errors
+`resource` =  A resource error indicating a lack of memory, space or time/cpu or other resource
+`right` = A security related error, insufficient permissions or rights
+`permission` = A security related error, insufficient permissions or rights
+`uncategorized` = Uncategorized error
