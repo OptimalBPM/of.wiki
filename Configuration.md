@@ -64,11 +64,11 @@ The database section hold settings that pertains to the database backend, server
 `permission`: A security related error, insufficient permissions 
 `uncategorized` = Uncategorized error  
 ### Node change categories
-`add` Something was added
-`remove` Something was removed
-`change` Something was changed
+`add` Something was added  
+`remove` Something was removed  
+`change` Something was changed  
 
 ### Attack categories
-`probe` The system considers itself being probed
-`dos` The system considers itself being under a denial-of-service attack
-`breakin` The system consider sitself being broken in to
+`probe` The system considers itself being probed  
+`dos` The system considers itself being under a denial-of-service attack  
+`breakin` The system consider sitself being broken in to  
