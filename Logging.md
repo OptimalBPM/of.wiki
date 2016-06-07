@@ -4,19 +4,21 @@ Logging is an important part of the Optimal framework, these are
 
 
 ### Severity levels
-`debug` = Debugging message  
-`info` = Informational message  
-`warning` = A warning  
-`alert` = Action must be taken immediately  
-`user` = A user error or error that can be corrected by the user  
-`error` = A problem but doesn't stop execution  
-`fatal` = A problem that causes something to stop functioning  
+To be able to respond intelligently to events in the system, and also to be able to filter data for the users, OF uses severity levels:
+`debug` Debugging message  
+`info` Informational message  
+`warning` A warning  
+`alert` Action must be taken immediately  
+`user` A user error or error that can be corrected by the user  
+`error` A problem but doesn't stop execution  
+`fatal` A problem that causes something to stop functioning  
 
 ### Event categories
+However, the severity of an event isn't enough information. So OF also divides events into categories:
 
-`notification`: A notification
+`notification`: A notification   
 
-### Error categories
+#### Error categories
 `internal`: An internal error, likely a bug in the system  
 `invalid`: A validation error, some information failed to validate, invalid reference  
 `communication`: A communications error  
