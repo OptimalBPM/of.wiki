@@ -17,7 +17,7 @@ The base of the Optimal Framework is the very intuitive CherryPy web framework, 
 
 ### Simple example
 
-The admin interface backend above is a bit too much for an example, so here is an easier one:
+The admin interface backend above is a bit too much for an example, so here is an easier one, it just returns a hello-world string:
 
 
 
@@ -43,7 +43,7 @@ class MyAPI(object):
 
 ### More real-life example
 
-No offence to the simple example, but usually, one want to use JSON and have some security measures, so here is a more realistic example:
+No offence to the simple example, but usually, one want to use JSON and have authentication and rights checks, so here is a more realistic example. It takes a JSON structure, takes the value of the "string" attribute, makes it uppercase and returns it in a JSON structure:
 
 ```python
 # First, import the cherrypy library, it is needed later
