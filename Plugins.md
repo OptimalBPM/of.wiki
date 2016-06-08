@@ -16,9 +16,7 @@ The base of the Optimal Framework is the very intuitive CherryPy web framework, 
 
 ### Simple example
 
-The admin interface backend above is a bit too much for an example, so here is an easier one, it just returns a hello-world string:
-
-
+This example just returns a hello-world string:
 
 ```python
 # First, import the cherrypy library, it is needed later
