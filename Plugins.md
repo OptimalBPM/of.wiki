@@ -4,7 +4,9 @@ _(For information on plugins to the admin user interface, see the [relevant admi
 The OF backend manages its plugins centrally, in the Plugins-class. 
 The plugin-class is responsible for handling all aspects of the plugins, like loading, initialisation and control.
 
-It is also meant to enable system to fail more gracefully. If, for example, a plugin raises unexpected errors it, and its dependent plugins, will not be loaded further, enabling the core system to start anyway and provide information and ways to solve most problems.
+It is also meant to enable the system to fail more gracefully. If, for example, a plugin raises unexpected errors, it and its dependent plugins will not be loaded further. 
+
+This enables the core system to start anyway and provide information and ways to solve most problems.
 
 # Extending the API
 
