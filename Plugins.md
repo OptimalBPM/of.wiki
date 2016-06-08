@@ -65,3 +65,23 @@ def init_web(_broker_scope):
     _broker_scope["plugins"].call_hook("after_admin_ui", _broker_scope = _broker_scope,
                                        _admin_object = _broker_scope["web_root"].admin)
 ```
+
+
+# API extensions 
+
+To extend the API, one simply create one or more class, add some decorators and then place those somewhere, perhaps on the web root as being done with the admin interface above.
+ 
+The base of the Optimal Framework is the very intuitive CherryPy web framework, and with CherryPy, the class structure becomes the backend structure. For example, "save" is just a function in the CherryPyNode class, and as the CherryPyNode class is in a property of the CherryPyBroker class mounted at `/`, it ends up as `node/save`. And as this can be done dynamically, there are great possibilities, only limited by the architectural limits of Python, of which there are very few.
+
+## Example
+
+The admin interface backend above is a bit too much for an example, so here is an easier one:
+
+1. The class declaration
+
+```python
+```
+
+
+
+
