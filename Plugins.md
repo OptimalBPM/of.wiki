@@ -85,14 +85,6 @@ The admin interface backend above is a bit too much for an example, so here is a
 # First, import the cherrypy library, it is needed later
 import cherrypy
 
-
-
-"""
-The internal classes in Optimal Framework are called CherryPyClassName to separate them from the actual API
-implementations. Unless you have the same structure, you can call your classes what you want.
-
-"""""
-
 class MyAPI(object):
 
     # This example doesn't take any data, it just returns the hello-string.
@@ -147,20 +139,9 @@ implementations. Unless you have the same structure, you can call your classes w
 
 """""
 
-class MyAPI(object):
-
-    # First a simple example, it doesn't take any data, it just returns the hello-string.
-    @cherrypy.expose
-    def hello_world(self, **kwargs):
-        """
-        Returns a hard coded hello-world-string
-        :param kwargs: The query string as keyword arguments
-        :return: A string with the hard coded message
-        """
-        return "HELLO OPTIMAL WORLD!"
+class MyRealisticAPI(object):
 
     """
-    Then a little bit more fleshed out example:
     * It requires the input to be json
     * It requires the output from the function to be a json-style dict (don't put any unserializable stuff in there)
     * It requires the user to be logged on
