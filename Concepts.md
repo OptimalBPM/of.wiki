@@ -46,4 +46,4 @@ For commercial applications it becomes very easy to:
 * maintain several editions of a system (like community, enterprise).
 * add functionality in a modular way using plugins 
 
-For more information on how to create plugins, check out the [Plugins] article.
+For more information on how to create plugins, check out the [[Plugins]] article.
