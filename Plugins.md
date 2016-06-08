@@ -1,15 +1,14 @@
 
 _(For information on plugins to the admin user interface, see the [relevant admin-ui docs](https://github.com/OptimalBPM/of-admin/wiki/Plugins) )_
 
-OF manages its plugins centrally, in the Plugins-class. 
+The OF backend manages its plugins centrally, in the Plugins-class. 
 The plugin-class is responsible for handling all aspects of the plugins, like loading, initialisation and control.
 
 It is also meant to enable system to fail more gracefully. If, for example, a plugin raises unexpected errors it, and its dependent plugins, will not be loaded further, enabling the core system to start anyway and provide information and ways to solve most problems.
 
-
 # Extending the API
 
-To extend the API, one simply declare one or more class, add some decorators and then mount instances somewhere, perhaps on the web root as being done with the admin interface above. 
+To extend the backend API with ones own functionality, one simply declare one or more class, add some decorators and then mount instances somewhere, perhaps on the web root as being done with the admin interface above. 
 
 ## Class declarations
 The base of the Optimal Framework is the very intuitive CherryPy web framework, and with CherryPy, the class structure becomes the backend structure. For example, "save" is just a function in the CherryPyNode class, and as the CherryPyNode class is in a property of the CherryPyBroker class mounted at `/`, it ends up as `node/save`. And as this can be done dynamically, there are great possibilities, only limited by the architectural limits of Python, of which there are very few.
