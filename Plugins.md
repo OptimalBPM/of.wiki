@@ -16,7 +16,7 @@ The base of the Optimal Framework is the very intuitive CherryPy web framework, 
 
 ### Simple example
 
-This example just returns a hello-world string:
+This example is a working API extension, it simply returns a hello-world string:
 
 ```python
 # First, import the cherrypy library, it is needed later
