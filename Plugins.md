@@ -7,7 +7,7 @@ The plugin-class is responsible for handling all aspects of the plugins, like lo
 It is also meant to enable system to fail more gracefully. If, for example, a plugin raises unexpected errors it, and its dependent plugins, will not be loaded further, enabling the core system to start anyway and provide information and ways to solve most problems.
 
 
-# API extensions 
+# Extending the API
 
 To extend the API, one simply create one or more class, add some decorators and then place those somewhere, perhaps on the web root as being done with the admin interface above.
 
