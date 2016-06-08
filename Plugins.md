@@ -9,7 +9,7 @@ It is also meant to enable system to fail more gracefully. If, for example, a pl
 
 # Extending the API
 
-To extend the API, one simply create one or more class, add some decorators and then place those somewhere, perhaps on the web root as being done with the admin interface above.
+To extend the API, one simply declare one or more class, add some decorators and then mount instances somewhere, perhaps on the web root as being done with the admin interface above. 
 
 ## Class declarations
 The base of the Optimal Framework is the very intuitive CherryPy web framework, and with CherryPy, the class structure becomes the backend structure. For example, "save" is just a function in the CherryPyNode class, and as the CherryPyNode class is in a property of the CherryPyBroker class mounted at `/`, it ends up as `node/save`. And as this can be done dynamically, there are great possibilities, only limited by the architectural limits of Python, of which there are very few.
@@ -103,7 +103,7 @@ class MyRealisticAPI(object):
 
 ```
 
-### Mounting
+## Mounting
 
 Obviously, just declaring a class doesn't tell the broker where to publish the class, and continuing by using the realistic example, we want the function to be available as `/realistic/uppercase`.
 So we simply set a `realistic` property on the web root class in the hook(more on hooks in the next section):
