@@ -8,7 +8,7 @@ It is also meant to enable system to fail more gracefully. If, for example, a pl
 
 # Extending the API
 
-To extend the backend API with ones own functionality, one simply declare one or more class, add some decorators and then mount instances somewhere, perhaps on the web root as being done with the admin interface above. 
+To extend the backend API with ones own functionality, one simply declare one or more class, add some decorators and then mount instances somewhere in the site structure. 
 
 ## Class declarations
 The base of the Optimal Framework is the very intuitive CherryPy web framework, and with CherryPy, the class structure becomes the backend structure. For example, "save" is just a function in the CherryPyNode class, and as the CherryPyNode class is in a property of the CherryPyBroker class mounted at `/`, it ends up as `node/save`. And as this can be done dynamically, there are great possibilities, only limited by the architectural limits of Python, of which there are very few.
