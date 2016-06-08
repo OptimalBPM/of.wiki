@@ -43,9 +43,7 @@ class MyAPI(object):
 
 ### More real-life example
 
-The admin interface backend above is a bit too much for an example, so here is an easier one:
-
-
+No offence to the simple example, but usually, one want to use JSON and have some security measures, so here is a more realistic example:
 
 ```python
 # First, import the cherrypy library, it is needed later
