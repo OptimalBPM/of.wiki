@@ -105,6 +105,18 @@ class MyRealisticAPI(object):
 
 ```
 
+### Mounting
+
+Obviously, just declaring a class doesn't tell the broker where to publish the class, and continuing by using the realistic example, we want the function to be available as `/realistic/uppercase`.
+So we simply set a `realistic` property on the web root class in the hook(more on hooks in the next section):
+```python
+from .api_extentions.realistic import MyRealisticClass
+
+def init_web(_broker_scope):
+    # Initialize the MyRealisticClass at /realistic
+    _broker_scope["web_root"].realistic = MyRealisticClass()
+```
+
 # Hooks
 
 An important feature of the Optimal Framework plugins is its hook system.
@@ -164,4 +176,3 @@ def init_web(_broker_scope):
     _broker_scope["plugins"].call_hook("after_admin_ui", _broker_scope = _broker_scope,
                                        _admin_object = _broker_scope["web_root"].admin)
 ```
-
