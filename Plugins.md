@@ -1,13 +1,12 @@
 
 _(For information on plugins to the admin user interface, see the [relevant admin-ui docs](https://github.com/OptimalBPM/of-admin/wiki/Plugins) )_
 
-The OF backend manages its plugins centrally, in the Plugins-class. 
-The plugin-class is responsible for handling all aspects of the plugins, like loading, initialisation and control.
-
-It is also meant to enable the system to fail more gracefully. If, for example, a plugin raises unexpected errors, it and its dependent plugins will not be loaded further. 
+Plugins aren't only to make the system easy to extend and customize, is also meant to enable the system to fail more gracefully. If, for example, a plugin raises unexpected errors, it and its dependent plugins will not be loaded further. 
 
 This enables the core system to start anyway and provide information and ways to solve most problems.
 
+The OF backend manages its plugins centrally, in the Plugins-class. 
+The plugin-class is responsible for handling all aspects of the plugins, like loading, initialisation and control.
 # Extending the API
 
 To extend the backend API with ones own functionality, one simply declare one or more class, add some decorators and then mount instances somewhere in the site structure. 
