@@ -6,8 +6,8 @@ _(For information on plugins to the admin user interface, see the [relevant admi
 Plugins aren't only to make the system extendable and customizeable. In OF, it has further purposes:
 
 * Stability: It enables the system to fail more gracefully<br />
-If, for example, a plugin raises unexpected errors, it and its dependent plugins will not be loaded further.<br />This enables the core system to start anyway and provide information and ways to solve most problems.
-* Structure: I contributes a measure of order and transparency<br />
+If, for example, a plugin raises unexpected errors, it and its dependent plugins will not be loaded further.<br />This enables the core system to start anyway and provide information and ways to solve the problem.
+* Structure: It contributes a measure of order and transparency<br />
 The way plugins are implemented in OF, it is easy to know what is part of the plugin and part of the framework.<br /> The plugin is also left to do things more its own way, OF only provides services, it doesn't force implementations to be made a certain way.
 * Simplicity: Implementations become easier<br />
 A plugin with a hook-based architecture is very easy to write, it lower the barrier of entry significantly
