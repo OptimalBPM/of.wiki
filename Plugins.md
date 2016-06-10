@@ -22,7 +22,15 @@ So, since:
 2. The CherryPyNode class has been set as the `node` property of the CherryPyBroker class  
 3. `save` is a function in the CherryPyNode class  
 
+...like this:
+```
+--web_root (CherryPyBroker instance)
+  --node(CherryPyNode instance)
+    --save(Function)
+```
 ...`save` ends up being published as `node/save`.
+
+
 
 Setting a mounted class' property value to a class instance effectively mounts that class there and publishes it. And to that class you can in turn add properties holding other classes, building a `/property/property/property/function` site structure.
 
