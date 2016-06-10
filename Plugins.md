@@ -6,18 +6,35 @@ Plugins aren't only to make the system easy to extend and customize, is also mea
 This enables the core system to start anyway and provide information and ways to solve most problems.
 
 The OF backend manages its plugins centrally, in the Plugins-class. 
-The plugin-class is responsible for handling all aspects of the plugins, like loading, initialisation and control.
+The plugin-class is responsible for handling all aspects of the plugins, like loading, initialisation and control. When the broker starts, it walks through all plugins in the plugins folder an collects all necessary information from their definitions.json-files. 
+
+Plugins can add many kinds of things to the OF backend, like functionality, schemas, new constants and more.
+First, however, we will delve into extending the API, which is likely to be a primary goal of any OF based development. Thankfully, that it pretty easy:
+
 # Extending the API
 
-To extend the backend API with ones own functionality, one simply declare one or more class, add some decorators and then mount instances somewhere in the site structure. 
+The base of the Optimal Framework is the very intuitive CherryPy web framework, and with CherryPy, the class structure becomes the backend structure. 
+
+So, since:
+1. The CherryPyBroker class, called `web_root`, is mounted at "/"
+2. The CherryPyNode class has been set as the `node` property of the CherryPyBroker class
+3. `save` is a function in the CherryPyNode class
+
+...`save` ends up being published as `node/save`.
+
+Setting a mounted class' property value to a class instance effectively mounts that class there and publishes it. And to that class you can in turn add properties holding other classes, building a `/property/property/property/function` site structure.
+
+And as this can be done dynamically, there are great possibilities, only limited by the architectural limits of Python, of which there are very few.
+
+This is given that the class has functions with the @cherrypy.expose decorator, of course. 
+
+So to extend the backend API with ones own functionality, one simply declare one or more classes, add some decorators and then mount instances somewhere in the site structure. 
+We look at mounting later, but first, how does such a class look?
 
 ## Class declarations
-The base of the Optimal Framework is the very intuitive CherryPy web framework, and with CherryPy, the class structure becomes the backend structure. For example, "save" is just a function in the CherryPyNode class, and as the CherryPyNode class is in a property of the CherryPyBroker class mounted at `/`, it ends up as `node/save`. And as this can be done dynamically, there are great possibilities, only limited by the architectural limits of Python, of which there are very few.
 
-The OF broker has a variable called `web_root` in its scope. That is the root, the "/" of the broker. 
-Setting one of its properties effectively mounts a class there and published it. 
 
-Given that the class has functions with the @cherrypy.expose decorator, of course. 
+As said before, OF is based on CherryPy. So adding stuff is just creating classes with functions that has the @cherrypy.expose decorator. So not only is the structure intuitive, creating such a class is _easy_.
 
 ### Simple example
 
