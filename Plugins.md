@@ -28,7 +28,7 @@ So, since:
   --node(CherryPyNode instance)
     --save(Function)
 ```
-...`save` ends up being published as `node/save`.
+...`save` ends up being published as `/node/save`.
 
 
 
