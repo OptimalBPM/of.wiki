@@ -18,7 +18,8 @@ The OF backend manages its plugins centrally, in the Plugins-class.
 The plugin-class is responsible for handling all aspects of the plugins, like loading, initialisation and control. When the broker starts, it walks through all plugins in the plugins folder an collects all necessary information from their definitions.json-files. 
 
 **What**
-Plugins can add many kinds of things to the OF backend, like functionality, schemas, new constants and more.
+
+Plugins can add many kinds of things to the OF backend, like functionality, schemas, and even inject and change variables. Also, and because it is Python, the system can change significantly in run time.
 
 First, however, we will delve into extending the API, which is likely to be a primary goal of any OF based development. Thankfully, that it pretty easy:
 
