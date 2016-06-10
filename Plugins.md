@@ -1,13 +1,22 @@
 
 _(For information on plugins to the admin user interface, see the [relevant admin-ui docs](https://github.com/OptimalBPM/of-admin/wiki/Plugins) )_
 
-Plugins aren't only to make the system easy to extend and customize, is also meant to enable the system to fail more gracefully.  
-If, for example, a plugin raises unexpected errors, it and its dependent plugins will not be loaded further. 
+**Why**
 
-This enables the core system to start anyway and provide information and ways to solve most problems.
+Plugins aren't only to make the system easy to extend and customize. In OF, it has further purposes:
+
+* Stability: It enables the system to fail more gracefully.<br />
+If, for example, a plugin raises unexpected errors, it and its dependent plugins will not be loaded further.<br />This enables the core system to start anyway and provide information and ways to solve most problems.
+* Structure: I contributes a measure of order and transparency<br />
+The way plugins are implemented in OF, it is easy to know what is part of the plugin and part of the framework.<br /> The plugin is also left to do things more its own way, OF only provides services, it doesn't force implementations to be made a certain way.
+* Simplicity: Implementations become easier<br />
+A plugin with a hook-based architecture is very easy to write, it lower the barrier of entry significantly
+
+**How**
 
 The OF backend manages its plugins centrally, in the Plugins-class. 
 The plugin-class is responsible for handling all aspects of the plugins, like loading, initialisation and control. When the broker starts, it walks through all plugins in the plugins folder an collects all necessary information from their definitions.json-files. 
+
 
 Plugins can add many kinds of things to the OF backend, like functionality, schemas, new constants and more.
 First, however, we will delve into extending the API, which is likely to be a primary goal of any OF based development. Thankfully, that it pretty easy:
