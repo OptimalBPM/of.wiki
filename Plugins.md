@@ -45,7 +45,7 @@ So, since:
 
 
 
-Setting a mounted class' property value to a class instance effectively mounts that class there and publishes it. And to that class you can in turn add properties holding other classes, building a `/property/property/property/function` site structure.
+Setting a mounted class's property value to a class instance effectively mounts that class there and publishes it. And to that class you can in turn add properties holding other classes, building a `/property/property/property/function` site structure.
 
 And as this can be done dynamically, there are great possibilities, only limited by the architectural limits of Python, of which there are very few.
 
