@@ -16,8 +16,8 @@ A plugin with a hook-based architecture is very easy to write, it lower the barr
 
 **How**
 
-The OF backend manages its plugins centrally, in the Plugins-class. 
-The plugin-class is responsible for handling all aspects of the plugins, like loading, initialisation and control. When the broker starts, it walks through all plugins in the plugins folder an collects all necessary information from their definitions.json-files. 
+The OF backend manages its plugins centrally, in the Plugins class. 
+The Plugin class is responsible for handling all aspects of the plugins, like loading, initialisation and control. When the broker starts, it walks through all plugins in the plugins folder an collects all necessary information from their definitions.json-files. 
 
 **What**
 
