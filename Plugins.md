@@ -35,7 +35,42 @@ From now on, OF will now look for more information about the plugin in the folde
 
 ## definitions.json
 
-More information is provided using a file called definitions.json. This is a 
+More information is provided using a file called definitions.json. 
+On initialisation, the definitions file of each plugin is cumulatively added to a the main definition structure. This means that a plugin can add to namespaces, or override settings made by other plugins.
+
+Therefore, the structure will turn out like this:
+```json
+{
+  "plugins": {
+    "example": {
+      "description": "Our example plugin",
+      "dependencies": {},
+      "failOnError": true,
+      "admin-ui": {
+        "mountpoint": "example",
+        "menus": [
+          {
+            "caption": "EXAMPLE",
+            "weight": 0.4,
+            "path": "control",
+            "items": [],
+            "right": "Administer"
+          }
+        ]
+      },
+      "hooks_module": "hooks_broker"
+    }
+  },
+  "namespaces": {
+    "bpm": {
+      "description": "Optimal BPM",
+      "title": "Optimal BPM"
+    }
+  }
+}
+```
+
+
 
 
 # Extending the API
