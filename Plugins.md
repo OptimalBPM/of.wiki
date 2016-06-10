@@ -172,3 +172,5 @@ def init_web(_broker_scope):
     _broker_scope["plugins"].call_hook("after_admin_ui", _broker_scope = _broker_scope,
                                        _admin_object = _broker_scope["web_root"].admin)
 ```
+
+The purpose of the "after_admin_ui" hook is to make it possible for other server side plugins, like the Optimal BPM one, to do stuff after the admin plugin has initialized. They would just implement the "after_admin_ui" function in their hooks.py, or whatever they may call their main hook file.
