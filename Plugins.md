@@ -1,6 +1,8 @@
 
 _(For information on plugins to the admin user interface, see the [relevant admin-ui docs](https://github.com/OptimalBPM/of-admin/wiki/Plugins) )_
 
+#About
+
 **Why**
 
 Plugins aren't only to make the system extendable and customizeable. In OF, it has further purposes:
