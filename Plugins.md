@@ -1,7 +1,8 @@
 
 _(For information on plugins to the admin user interface, see the [relevant admin-ui docs](https://github.com/OptimalBPM/of-admin/wiki/Plugins) )_
 
-Plugins aren't only to make the system easy to extend and customize, is also meant to enable the system to fail more gracefully. If, for example, a plugin raises unexpected errors, it and its dependent plugins will not be loaded further. 
+Plugins aren't only to make the system easy to extend and customize, is also meant to enable the system to fail more gracefully.  
+If, for example, a plugin raises unexpected errors, it and its dependent plugins will not be loaded further. 
 
 This enables the core system to start anyway and provide information and ways to solve most problems.
 
