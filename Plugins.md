@@ -168,7 +168,7 @@ def init_web(_broker_scope):
                                                     _web_config=_broker_scope["web_config"],
                                                     _plugins=_broker_scope["plugins"].plugins)
 
-    # Call our own hooks
+    # Call our own backend hooks
     _broker_scope["plugins"].call_hook("after_admin_ui", _broker_scope = _broker_scope,
                                        _admin_object = _broker_scope["web_root"].admin)
 ```
