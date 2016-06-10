@@ -62,15 +62,22 @@ Therefore, the structure will turn out like this:
     }
   },
   "namespaces": {
-    "bpm": {
-      "description": "Optimal BPM",
-      "title": "Optimal BPM"
+    "example": {
+      "description": "Example namespace",
+      "title": "example"
     }
   }
 }
 ```
 
+There are two main parts, plugins and namespaces:
+**Plugins**
+Contains a list of the plugins that is to be configured, usually, this is only ones own.
 
+**Namespaces**
+If a plugin want to add a namespaces to the system, this is where to do it.
+Namespaces are used extensively in the system to group definitions and functionality .
+For example, schemas in OF have a namespace property
 
 
 # Extending the API
