@@ -17,9 +17,10 @@ First, however, we will delve into extending the API, which is likely to be a pr
 The base of the Optimal Framework is the very intuitive CherryPy web framework, and with CherryPy, the class structure becomes the backend structure. 
 
 So, since:
-1. The CherryPyBroker class, called `web_root`, is mounted at "/"
-2. The CherryPyNode class has been set as the `node` property of the CherryPyBroker class
-3. `save` is a function in the CherryPyNode class
+
+1. The CherryPyBroker class, called `web_root`, is mounted at "/"  
+2. The CherryPyNode class has been set as the `node` property of the CherryPyBroker class  
+3. `save` is a function in the CherryPyNode class  
 
 ...`save` ends up being published as `node/save`.
 
