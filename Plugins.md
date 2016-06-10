@@ -33,7 +33,7 @@ These are the steps:
 Actually that was just one step. And that is actually true. A plugin in OF is a folder in the plugins folder.
 From now on, OF will now look for more information about the plugin in the folder.
 
-## definitions.json
+## `definitions.json`
 
 More information is provided using a file called definitions.json. 
 On initialisation, the definitions file of each plugin is cumulatively added to a the main definition structure. This means that a plugin can add to namespaces, or override settings made by other plugins.
