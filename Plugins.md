@@ -39,7 +39,7 @@ As said before, OF is based on CherryPy. So adding stuff is just creating classe
 
 ### Simple example
 
-This example is a working API extension, it simply returns a hello-world string:
+This example is a fully function working API extension class, it simply returns a hello-world string:
 
 ```python
 # First, import the cherrypy library, it is needed later
