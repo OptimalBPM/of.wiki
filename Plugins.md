@@ -57,7 +57,7 @@ We look at mounting later, but first, how does such a class look?
 ## Class declarations
 
 
-As said before, OF is based on CherryPy. So adding stuff is just creating classes with functions that has the @cherrypy.expose decorator. So not only is the structure intuitive, creating such a class is _easy_.
+As said before, OF is built on [CherryPy](http://docs.cherrypy.org/en/latest/). So adding stuff is just creating classes with functions that has the @cherrypy.expose decorator. So not only is the structure intuitive, creating such a class is _easy_.
 
 ### Simple example
 
