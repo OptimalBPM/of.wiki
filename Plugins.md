@@ -14,6 +14,10 @@ To extend the backend API with ones own functionality, one simply declare one or
 ## Class declarations
 The base of the Optimal Framework is the very intuitive CherryPy web framework, and with CherryPy, the class structure becomes the backend structure. For example, "save" is just a function in the CherryPyNode class, and as the CherryPyNode class is in a property of the CherryPyBroker class mounted at `/`, it ends up as `node/save`. And as this can be done dynamically, there are great possibilities, only limited by the architectural limits of Python, of which there are very few.
 
+The OF broker has a variable called `web_root` in its scope. That is the root, the "/" of the broker. 
+Setting one of its properties effectively mounts a class there and published it. 
+
+Given that the class has functions with the @cherrypy.expose decorator, of course. 
 
 ### Simple example
 
