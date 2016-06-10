@@ -23,7 +23,20 @@ The Plugin class is responsible for handling all aspects of the plugins, like lo
 
 Plugins can add many kinds of things to the OF backend, like functionality, schemas, and even inject and change variables. Also, and because it is Python, the system can change significantly in run time.
 
-First, however, we will delve into extending the API, which is likely to be a primary goal of any OF based development. Thankfully, that it pretty easy:
+First, however, we will learn how to create a plugin, but then delve into extending the API, which is likely to be a primary goal of any OF based development. Thankfully, that it pretty easy:
+
+# Creating the plugin
+
+These are the steps:
+* Create a folder in the plugins directory with the name of the plugin.
+
+Actually that was just one step. And that is actually true. A plugin in OF is a folder in the plugins folder.
+From now on, OF will now look for more information about the plugin in the folder.
+
+## definitions.json
+
+More information is provided using a file called definitions.json. This is a 
+
 
 # Extending the API
 
