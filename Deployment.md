@@ -47,7 +47,15 @@ It is also possible to specify a branch via the`branch`-property.
 ## Plugin installation
 
 what actually happens when the installer first installs the plugin, is that it clones the git repository.
-There are a number of advantages to using GIT. The 
+There are a number of advantages to using GIT, a VCS, from a setup perspective:
+* safe, hashes are always made and verified
+* flexible, easy to change into using any branch or commit
+* a nice way to integrate plugin development and deployment, no intermediary steps
+* updating is just a git command
+
+
+
+
 
 
 
