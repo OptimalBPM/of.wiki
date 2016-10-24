@@ -29,7 +29,25 @@ They may take quite a lot of disk space, also they need to be writeable by the a
 
 
 ### Plugins
-An application in OF is typically a plugin. Here, they are listed by their registered identifier
-https://github.com/OptimalBPM/of/wiki/Plugins
+An application in OF is typically a plugin(https://github.com/OptimalBPM/of/wiki/Plugins
+), and in the plugins dictionary, they are listed by their registered identifier, in this case we are looking at the of-admin plugin. 
+This will cause the setup to install the of-admin plugin (the Optimal Framework admin interface):
+
+```json
+  "plugins": {
+    "admin": {
+      "url": "https://github.com/OptimalBPM/of-admin.git",
+      "branch": "main"
+    }
+  }
+```
+The `url` is the URL of the git-repository of the plugin. 
+It is also possible to specify a branch via the`branch`-property.
+
+## Plugin installation
+
+what actually happens when the installer first installs the plugin, is that it clones the git repository.
+There are a number of advantages to using GIT. The 
+
 
 
